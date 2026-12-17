@@ -16,6 +16,11 @@ def main() -> None:
     out_dir = "/output"
     os.makedirs(out_dir, exist_ok=True)
     src = os.path.join(HERE, "picture.jpg")
+    if not os.path.isfile(src):
+        raise SystemExit(f"missing entry picture: {src}")
+    size = os.path.getsize(src)
+    if size > 1_048_576:
+        raise SystemExit(f"entry picture over 1 MiB gate: {size} bytes")
     dst = os.path.join(out_dir, "entry.png")
     shutil.copyfile(src, dst)
     os.chmod(dst, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
