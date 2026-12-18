@@ -1,8 +1,8 @@
 """Write the entry picture to /output/entry.png.
 
-The picture: a tiny flour-dusted kitchen robot in a crooked chef hat,
-proudly hoisting a hilariously lopsided sourdough loaf overhead with one
-arm while flexing the other, flour handprint on its belly.
+The picture: a tiny flour-dusted kitchen robot in a crooked oversized chef
+hat, leaning sideways under a hilariously lopsided sourdough loaf bigger
+than itself, one foot lifting off the counter as it counterbalances.
 """
 import os
 import shutil
