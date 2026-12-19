@@ -1,8 +1,11 @@
 """Write the entry picture to /output/entry.png.
 
-The picture: a tiny flour-dusted kitchen robot in a crooked oversized chef
-hat, leaning sideways under a hilariously lopsided sourdough loaf bigger
-than itself, one foot lifting off the counter as it counterbalances.
+The picture (v3, "Held High on One Foot"): a tiny flour-dusted kitchen
+robot, flour handprint on its cheek and oversized chef hat slipping
+sideways, holds a hilariously lopsided steaming sourdough loaf bigger
+than itself high like a trophy, counterbalancing on one foot on a wooden
+counter, the other foot kicked up, one eye squinting with pride, flour
+footprints trailing behind it, against a clean warm background.
 """
 import os
 import shutil
